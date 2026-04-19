@@ -1,0 +1,678 @@
+{
+  "query": "TITLE-ABS-KEY((\"physics-informed neural network*\" OR \"physics informed neural network*\" OR PINN OR PINNs OR \"physics-guided neural network*\" OR \"physics-constrained neural network*\") AND (\"fuzzy logic\" OR \"fuzzy rule*\" OR \"fuzzy inference\" OR \"fuzzy system*\" OR \"neuro-fuzzy\" OR ANFIS OR \"adaptive neuro-fuzzy inference system*\" OR \"fuzzy neural network*\" OR (\"Takagi-Sugeno\" W/3 fuzzy))) AND NOT TITLE(\"dark matter\" OR image* OR segmentation OR classifier OR clustering)",
+  "total_hits": 36,
+  "returned_entries": 36,
+  "entries": [
+    {
+      "title": "IA2UCS: An Intelligent Atmospheric-Adaptive UAV Control System Using Machine Learning and Real-Time Weather Integration for Enhanced Flight Stability",
+      "scopus_id": "105033544623",
+      "eid": "2-s2.0-105033544623",
+      "doi": "10.1002/adc2.70054",
+      "publication_name": "Advanced Control for Applications Engineering and Industrial Systems",
+      "cover_date": "2026-06-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Divakar D."
+      ],
+      "affiliations": [
+        "Visvesvaraya Technological University"
+      ],
+      "abstract": "Conventionally, Unmanned Aerial Vehicle (UAV) control systems are not able to handle atmospheric uncertainty such as wind turbulence, precipitation-induced aerodynamic changes, and temperature changes, which degrade flight stability and mission reliability. Intending to introduce an Intelligence Atmospheric-Adaptive UAV Control System (IA2UCS), this research uses Machine Learning (ML) algorithms with atmospheric data to improve the UAV performance in dynamic environmental conditions. These limitations are overcome in the proposed IA2UCS framework by the following three interconnected modules: (1) Robust Adaptive Control Module (RACM) that uses sliding mode control with Deep Reinforcement Learning (DRL) adaptation to deal with lumped uncertainties, (2) Predictive Atmospheric Intelligence System (PAIS) that uses ensemble learning algorithms, such as Random Forest, Long Short-Term Memory (LSTM) networks, and Physics-Informed Neural Networks (PINNs) to predict the weather, and (3) Flight Safety Assessment Protocol (FSAP) that uses fuzzy logic-based risk evaluation to determine the flight conditions. The approach is to include real-time sensor fusion, historical meteorological data analysis and adaptive parameter tuning to maximize flight performance. The proposed system demonstrates high resilience to actuator faults, rapid fault detection under 0.5 s, and stable recovery within 2 s, making it suitable for real-world deployment in complex atmospheric environments."
+    },
+    {
+      "title": "A battery state of health prediction method based on fuzzy stochastic configuration physics-informed neural network",
+      "scopus_id": "105035262246",
+      "eid": "2-s2.0-105035262246",
+      "doi": "10.1016/j.est.2026.121266",
+      "publication_name": "Journal of Energy Storage",
+      "cover_date": "2026-04-10",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Liu Z."
+      ],
+      "affiliations": [
+        "Guizhou University"
+      ],
+      "abstract": "State of Health (SOH) is a critical metric for evaluating battery lifespan and performance, with its accurate estimation being paramount for the reliable operation of battery systems. However, challenges persist in constructing robust SOH estimation models due to factors such as diverse battery types and complex operating conditions. Traditional data-driven approaches often neglect intrinsic physical characteristics, resulting in limited prediction accuracy. To address this, this paper proposes a neural network model that integrates physical information with fuzzy stochastic configuration (FSCPINN) to achieve a more accurate and adaptive estimation of SOH. The model innovates through three key aspects: first, integrating an autoencoder (AE) module with a physics-informed neural network (PINN) to enhance feature extraction and reconstruction capabilities under small-sample conditions; second, incorporating a stochastic configuration network (SCN) that dynamically increases hidden layer nodes to adapt to varying model complexity and improve fitting ability; Finally, it incorporates an Intuitive Fuzzy Strategy (IFS) to guide selection of SCN nodes and dynamically balance physical loss weights, thereby implementing a physically adaptive loss mechanism. The proposed FSCPINN model was validated on two publicly available battery datasets. Experimental results demonstrate its superior performance in estimation accuracy and generalization capability, confirming the method’s effectiveness and practicality."
+    },
+    {
+      "title": "Physics-informed neural networks enhanced by cross-attention-based feature fusion and fuzzy logic for solving nonlinear PDEs",
+      "scopus_id": "105027087818",
+      "eid": "2-s2.0-105027087818",
+      "doi": "10.1016/j.neucom.2025.132565",
+      "publication_name": "Neurocomputing",
+      "cover_date": "2026-03-14",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Jing X.T."
+      ],
+      "affiliations": [
+        "Northwest Normal University China"
+      ],
+      "abstract": "Physics-Informed Neural Networks (PINNs) have emerged as a powerful paradigm for solving Partial Differential Equations (PDEs). Despite their success, existing PINN approaches face notable limitations when tackling complex nonlinear dynamics, noisy data, and input uncertainties. To overcome these challenges, this study proposes a novel cross-attention-based feature fusion PINN (CAFPINN) that synergistically combines fuzzy logic modeling with a lightweight cross-attention mechanism. In the proposed architecture, query vectors are generated by the neural network branch, while keys and values are derived from fuzzy feature representations. These heterogeneous features are adaptively fused through a residual-style feature fusion module based on dot-product cross-attention, enabling feature-level fusion of neural and fuzzy features. Unlike traditional fuzzy systems that produce explicit control values, our framework treats fuzzy rule responses as intermediate fuzzy-rule-based representations, which are directly fused with neural features to structurally model uncertainty. The proposed method is evaluated on forward and inverse problems involving the Allen–Cahn (AC)equation, Burgers equation, and the Korteweg–de Vries (KdV) equation. Experimental results demonstrate substantial improvements in both accuracy and stability, highlighting the generality and effectiveness of the method. These findings underscore the promising potential of integrating cross-attention mechanisms and fuzzy logic into the PINN framework for solving a broad range of PDE problems."
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING APPLICATIONS IN PREDICTION OF SCOUR-A REVIEW",
+      "scopus_id": "105035174936",
+      "eid": "2-s2.0-105035174936",
+      "doi": null,
+      "publication_name": "Larhyss Journal",
+      "cover_date": "2026-03-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Dhimmar P."
+      ],
+      "affiliations": [
+        "Gujarat Technological University"
+      ],
+      "abstract": "Scour around bridge piers is one of the major attributes of bridge failure. Scour prediction has primarily depended on physical modelling and empirical formulas. Traditional empirical formulas are often insufficient for accounting for the intricate interactions of hydraulic, sediment, and geometric parameters. This paper presents a state-of-the-art review of artificial intelligence and machine learning approaches to local scour prediction, spanning the literature from 2004 to 2025, with a focus on ML, hybrid, and physics-informed models. The study reviewed various models, including artificial neural networks, adaptive neuro-fuzzy inference systems, support vector machines, gene expression programming, particle swarm optimization-based hybrids, and physics-informed neural networks, and compared early-warning Internet of Things systems. The paper offers a comprehensive evaluation of the strengths and limitations of existing machine learning models for scour estimation, considering factors such as data availability, interpretability, and adaptability to changing environmental conditions. The study also emphasizes recent advances such as deep learning, long short-term memory, convolutional neural network architectures, and physics-guided networks. Case studies and methodological comparisons are supplied to show predictive supremacy and limitations of varying approaches. The study evaluates performance, challenges, and future directions like physics-constrained learning, digital twins, and real-time monitoring. AI and physics-informed models outperform traditional empirical equations in bridge scour prediction and enable real-time monitoring through digital twin frameworks."
+    },
+    {
+      "title": "Reciprocity-aware PINN-based seismic traveltime tomography and uncertainty quantification for models with irregular topography",
+      "scopus_id": "105029075283",
+      "eid": "2-s2.0-105029075283",
+      "doi": "10.1093/gji/ggag015",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2026-03-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "1",
+      "authors": [
+        "Wang Y."
+      ],
+      "affiliations": [
+        "Jilin University"
+      ],
+      "abstract": "In recent years, physics-informed neural networks (PINNs) have emerged as a powerful tool for seismic traveltime modelling and tomography. However, conventional PINNs do not consider applicable physical priors or quantify the uncertainty of the inverse problem, which is critical for reliable geological interpretation with topographical complexity. Thus, we propose a comprehensive PINN-based framework designed to tackle the critical challenge of inverting for the velocity in models with irregular topography, while also quantifying the inherent uncertainty. Leveraging automatic differentiation, our mesh-free approach directly accommodates complex surfaces without the need for specialized grids. To enhance inversion accuracy and physical consistency, we uniquely incorporate additional physical priors, namely well-log velocity profile and the principle of reciprocity. Furthermore, to address the non-uniqueness of the inverse problem, we integrate Monte Carlo (MC) Dropout to efficiently quantify model uncertainty without architectural modifications. Through 2-D and 3-D experiments on synthetic and real-world geological models, we demonstrate that our method accurately inverts for velocity structures with highly irregular topography. Results show that the inclusion of physical priors significantly improves model performance, while uncertainty quantification via MC dropout successfully highlights regions of higher uncertainty in the inverted velocity field, aligning with geological complexities in the velocities. This work establishes a robust and practical methodology for accurate and reliable seismic tomography in challenging geological settings."
+    },
+    {
+      "title": "Regional geomagnetic field modelling method based on a two-stage adaptive weight physics-informed neural network",
+      "scopus_id": "105027998932",
+      "eid": "2-s2.0-105027998932",
+      "doi": "10.1093/gji/ggaf535",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2026-03-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "1",
+      "authors": [
+        "Zhu B."
+      ],
+      "affiliations": [
+        "Naval University of Engineering"
+      ],
+      "abstract": "Regional geomagnetic field models are used to delineate intricate details of the Earth’s magnetic field and have significant application value in precision navigation and geomagnetic exploration. However, traditional modelling methods often encounter challenges when applied to sparse data, leading to issues like low model resolution and accuracy, as well as limited generalizability. The recently developed physics-informed neural networks (PINNs), a powerful modelling tool, presents a viable alternative for regional geomagnetic field modelling. This study employed the PINNs method to construct a geomagnetic field model for satellite altitudes over the Chinese region, based on the Swarm satellite data set provided by the European Space Agency. An adaptive weight training method was used for the two-stage training process, involving an initial pre-training and subsequent fine-tuning of the model. Experimental verification shows that the proposed algorithm enhanced the model’s fidelity to physical laws, improved its resolution and prediction accuracy (reducing the root mean square errors for geomagnetic components to as low as 4 nT), and enhanced its generalizability, with the total field intensity F and the prediction accuracy of both the X- and Y-components demonstrating superiority over that of other traditional methods. Collectively, these advancements enable efficient regional geomagnetic field modelling while providing a foundation for more reliable and precise predictions."
+    },
+    {
+      "title": "Status Prediction in a Fuzzy Conflict Model with Chaotic Behavior Using a Physics-Informed Neural Network",
+      "scopus_id": "85218247518",
+      "eid": "2-s2.0-85218247518",
+      "doi": "10.1007/s40815-024-01936-4",
+      "publication_name": "International Journal of Fuzzy Systems",
+      "cover_date": "2026-02-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Bak G."
+      ],
+      "affiliations": [
+        "Chonnam National University"
+      ],
+      "abstract": "Conflict is ubiquitous and unavoidable in human life and society. Moreover, predicting chaotic conflicts with sensitivity to the initial conditions generated by a fuzzy conflict model is challenging. This paper introduces a novel chaotic status prediction method for the fuzzy conflict model influenced by external forces, applying a physics-informed neural network (PINN), which integrates physical laws into machine learning, to address the challenges posed by limited data availability. The model is trained with only 20%, 40%, and 60% of the total data, and its performance is evaluated using the mean squared error, symmetric mean absolute percentage error, and R2. Validated via phase portraits and time-series data, the results demonstrate satisfactory prediction accuracy even with a limited training dataset. Furthermore, comparing the proposed PINN model with traditional deep learning models for conflict-state prediction confirms that the proposed approach demonstrates significantly superior performance. This approach mitigates the sensitivity to the initial conditions in the fuzzy conflict model with external forces."
+    },
+    {
+      "title": "Hybrid ANFIS-PINN-WGAN-GP Optimization for Low-Cost Fr4-Based X-Band Microstrip Antenna Array: Design, Fabrication, and Measurement",
+      "scopus_id": "105030575317",
+      "eid": "2-s2.0-105030575317",
+      "doi": "10.1007/s40998-026-01041-2",
+      "publication_name": "Iranian Journal of Science and Technology Transactions of Electrical Engineering",
+      "cover_date": "2026-01-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Tozoğlu Ç."
+      ],
+      "affiliations": [
+        "Republic of Turkey Ministry of National Education Ereğli Science and Art Center"
+      ],
+      "abstract": "High-resolution, low sidelobe level microstrip antenna arrays are critical for modern radar systems. However, designing such arrays under manufacturing cost constraints remains challenging. This study presents a hybrid method to overcome the design challenge of X-band microstrip antenna arrays using standard FR4 substrates. Therefore a hybrid optimization methodology combining the Adaptive Neuro-Fuzzy Inference System (ANFIS), Physics-Informed Neural Networks (PINN), and Gradient-Penalised Wasserstein Generative Adversarial Networks (WGAN-GP) was employed. A total of 222 HFSS simulations were performed at 10.321 GHz, with five design parameters (patch width, patch length, element spacing, and feed positions) mapped to five performance metrics (gain, return loss, bandwidth, efficiency, and sidelobe level). The ANFIS model learned complex electromagnetic relationships, while PINN ensured physics consistency through Maxwellssss equations and resonance constraints, and WGAN-GP generated optimized design candidates. The hybrid model achieved 12.7% average prediction error compared to HFSS (High Frequency Structure Simulator) simulations. The optimized 2 × 2 array design was fabricated on FR4 substrate (εr = 4.4, tanδ = 0.02, h = 1.6 mm) and measured using a Keysight N5224A vector network analyzer. Measured results showed excellent impedance matching (S11 = − 40.89 dB at 10.2 GHz) and 700 MHz bandwidth. Side lobe levels between − 3.1 and − 4.6 dB, while higher than ideal, were found to be consistent with the expected FR4 substrate limitations due to the high loss tangent. The results obtained throughout the entire process from design to measurement for practical and cost-constrained antenna design demonstrate the effectiveness of the proposed model."
+    },
+    {
+      "title": "25th International Conference on Mathematical Modeling and Supercomputer Technologies, MMST 2025",
+      "scopus_id": "105030192577",
+      "eid": "2-s2.0-105030192577",
+      "doi": null,
+      "publication_name": "Communications in Computer and Information Science",
+      "cover_date": "2026-01-01",
+      "year": "2026",
+      "subtype": "Conference Review",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [],
+      "affiliations": [],
+      "abstract": "The proceedings contain 24 papers. The special focus in this conference is on Mathematical Modeling and Supercomputer Technologies. The topics include: Intelligent Investigator Support System for Assessing the Degree of Guilt of a Suspect Based on Fuzzy Neural Networks; a Study of Recurrent Neural Network Architectures Based on Fuzzy Logic for Financial Time Series Forecasting; construction of Multi-level Regular Networks Based on the Operation of Composition of Circulant Graphs; soil-Aware Physics-Informed Neural Networks for Modeling (137Cs) Migration; image-Feature-Informed Networks for Anomaly Detection in Video Game Frames; finding Myocardial Activation Moments in Rat Electrograms Using Deep Learning Segmentation Models; optimization of the Structure of the Solution of Parametric Problems by Methods of Modification of Ant Colonies Taking into Account Time Factors; optimization Problem for the Special Fuzzy Assignment Problem; generalized H2 Control of Linear Descriptor Systems; numerical Modeling of the Controlled Motion of a Spherical Robot with Electromagnetic Drive; the Worst-Case Disturbances Acting on Multi-mass Mechanical Systems; parallel Global Optimization Algorithm Employing Decision Trees for Launching Local Methods; application of Grid-Characteristic Method to the Numerical Simulation of Strong Short-Term Dynamic Loads on Underground Structures; numerical Simulation of Dynamic Compression of a Multilayer Package of Metal Meshes; Numerical Simulation of 3D Marine Seismic Exploration on HPC Systems; triple Analysis Algorithms in the Networks of the Calcium Neuron Activity; numerical Modeling of Elastic Waves in Thin Shells with Grid-Characteristic Method; problem of Boundary Observation for the Quasi-stationary Electrical Approximation; dynamics of a Multi-piston Vibro-Impact Mechanism Equipped with a Reactive Mass; stable Heteroclinic Cycle in the Motif of Generalized Lotka-Volterra Elements; on the Attractor–Repeller Collision in the Periodically Forced Duffing Equation; methods for Testing Refinery Material Balance Data Reconciliation Models."
+    },
+    {
+      "title": "PINNARX: A Physics-Informed Framework for Resilient Inertial Navigation in GNSS-Denied Environments",
+      "scopus_id": "105029367386",
+      "eid": "2-s2.0-105029367386",
+      "doi": "10.1109/TIM.2026.3659553",
+      "publication_name": "IEEE Transactions on Instrumentation and Measurement",
+      "cover_date": "2026-01-01",
+      "year": "2026",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Fekry A."
+      ],
+      "affiliations": [
+        "Electrical Engineering Branch"
+      ],
+      "abstract": "Accurate navigation in global navigation satellite system (GNSS)-denied environments remains a major challenge due to inertial sensor noise and signal loss. This article introduces a physics-informed nonlinear autoregressive exogenous (NARX) neural network (PINNARX) framework to enhance the performance of inertial measurement units (IMUs) utilizing low-cost inertial and enable robust navigation and enable robust navigation. By embedding physical constraints into the learning process—including acceleration consistency, angular rate fidelity, and temporal smoothness—the proposed method improves the quality of the raw sensor measurements before fusion with GNSS signals. An ablation study is conducted on the PINNARX model to quantitatively assess the individual contributions of the physical loss functions, optimizer choices, and delay configurations to the overall performance. The improved and physically consistent IMU data are integrated via a reduced inertial sensor system (RISS) and an extended Kalman filter (EKF), providing robust performance during GNSS outages. Experimental validation over real-world trajectories shows substantial improvements in positioning and orientation accuracy compared to baseline and artificial intelligence (AI)-enhanced approaches. Specifically, the proposed system reduces the 2-D position root-mean-square error (RMSE) by up to 70.3%; furthermore, the azimuth estimation accuracy increases by up to 87.3%, with improvements in both eastward and northward velocity estimates."
+    },
+    {
+      "title": "Trajectory tracking control of autonomous underwater vehicles: a review from classical methods to AI-based approaches",
+      "scopus_id": "105025689556",
+      "eid": "2-s2.0-105025689556",
+      "doi": "10.1007/s40435-025-01963-5",
+      "publication_name": "International Journal of Dynamics and Control",
+      "cover_date": "2026-01-01",
+      "year": "2026",
+      "subtype": "Review",
+      "citedby_count": 1,
+      "openaccess": "1",
+      "authors": [
+        "Eissa A.M."
+      ],
+      "affiliations": [
+        "Faculty of Engineering, Ain Shams University",
+        "Faculty of Engineering"
+      ],
+      "abstract": "Autonomous Underwater Vehicles (AUVs) are essential for applications such as seabed mapping, environmental monitoring, offshore infrastructure inspection, and search-and-rescue operations. However, achieving accurate trajectory tracking remains a fundamental challenge due to nonlinear and strongly coupled six-degree-of-freedom dynamics, hydrodynamic parameter uncertainties, environmental disturbances, and limitations introduced by sensor noise, actuator faults, and imperfect modeling of added mass, damping, and Coriolis–centripetal forces.Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework, this review systematically classifies trajectory-tracking control strategies for AUVs into three main categories. (i) Classical controllers, including PID and Sliding Mode Control (SMC), are analyzed for their simplicity, robustness, and ease of implementation. (ii) Intelligent controllers, such as Fuzzy Logic Control (FLC), Reinforcement Learning (RL), and Physics-Informed Neural Networks (PINNs), are reviewed for their adaptability, learning capabilities, and effectiveness in handling nonlinearities and time-varying disturbances, while addressing challenges related to data availability and computational cost. (iii) Hybrid approaches, including Adaptive Neuro-Fuzzy Inference Systems (ANFIS), Physics-Informed Reinforcement Learning (PI-RL), Fault-Tolerant Control (FTC), and Sim-to-Real Transfer (SRT) techniques, are examined for their ability to integrate model-based reliability with data-driven adaptability and improve resilience under uncertainties, noise, and faults.Classical controllers provide structural simplicity and robustness but suffer reduced accuracy in highly nonlinear and noisy environments. Intelligent methods like RL and PINNs improve adaptability and reduce tracking errors but demand extensive data and computational resources. Hybrid approaches, particularly ANFIS and PI-RL, achieve high tracking accuracy and maintain robust performance under various uncertainties. Sim-to-Real Transfer (SRT) techniques further enhance real-world deployment. A meta-analysis of 120 peer-reviewed studies quantifies performance trends in terms of root-mean-square error (RMSE), settling time, robustness, and computational cost. The review highlights future research opportunities in domain randomization, adaptive fault-tolerant control, and physics-guided hybrid learning to enable reliable real-world AUV operations."
+    },
+    {
+      "title": "Harnessing artificial neural networks for optimizing marine design: a comprehensive review of applications and innovations",
+      "scopus_id": "105015455971",
+      "eid": "2-s2.0-105015455971",
+      "doi": "10.1007/s40868-025-00190-z",
+      "publication_name": "Marine Systems and Ocean Technology",
+      "cover_date": "2025-12-01",
+      "year": "2025",
+      "subtype": "Review",
+      "citedby_count": 1,
+      "openaccess": "0",
+      "authors": [
+        "Ghani A.A."
+      ],
+      "affiliations": [
+        "Universiti Kuala Lumpur"
+      ],
+      "abstract": "Artificial Neural Networks (ANNs) are increasingly applied in marine design to optimize ship performance, navigation, hydrodynamics, structural integrity, and energy efficiency. This study presents a Systematic Literature Review (SLR) of 36 empirical studies (2019–2024) sourced from ScienceDirect and Scopus, identified through VOSviewer co-occurrence analysis and screened using the PRISMA method. The review examines (1) dominant application segments, (2) complementary methods used with ANN, and (3) targeted design parameters and performance metrics. Results show energy efficiency; notably fuel consumption and speed prediction, and navigation; including route planning and maneuvering being the most common domains. Hybrid approaches (e.g., ANN + Genetic Algorithms, Fuzzy Inference Systems, Finite Element Methods) consistently improve prediction accuracy and model robustness, enabling faster conceptual design and more reliable operational decision-making. ANN models have achieved sub-industry-standard error margins when trained on high-quality datasets, but face persistent issues with data dependency, interpretability, and generalization across varied conditions. Future directions include Physics-Informed Neural Networks (PINNs), lightweight onboard architectures for real-time use, and explainable AI frameworks to enhance transparency and regulatory acceptance. The findings provide actionable insights for advancing sustainable, efficient, and adaptive ANN-based solutions in marine engineering."
+    },
+    {
+      "title": "AI-Driven Control Strategies for FACTS Devices in Power Quality Management: A Comprehensive Review",
+      "scopus_id": "105023107452",
+      "eid": "2-s2.0-105023107452",
+      "doi": "10.3390/app152212050",
+      "publication_name": "Applied Sciences Switzerland",
+      "cover_date": "2025-11-01",
+      "year": "2025",
+      "subtype": "Review",
+      "citedby_count": 0,
+      "openaccess": "1",
+      "authors": [
+        "Kiasari M."
+      ],
+      "affiliations": [
+        "Dalhousie University"
+      ],
+      "abstract": "Current power systems are facing noticeable power quality (PQ) performance deterioration, which has been attributed to nonlinear loads, distributed generation, and extensive renewable energy infiltration (REI). These conditions cause voltage sags, harmonic distortion, flicker, and disadvantageous power factors. The traditional PI/PID-based scheme of control, when applied to Flexible AC Transmission Systems (FACTSs), demonstrates low adaptability and low anticipatory functions, which are required to operate a grid in real-time and dynamic conditions. Artificial Intelligence (AI) opens proactive, reactive, or adaptive and self-optimizing control schemes, which reformulate FACTS to thoughtful, data-intensive power-system objects. This literature review systematically studies the convergence of AI and FACTS technology, with an emphasis on how AI can improve voltage stability, harmonic control, flicker control, and reactive power control in the grid formation of various types of grids. A new classification is proposed for the identification of AI methodologies, including deep learning, reinforcement learning, fuzzy logic, and graph neural networks, according to specific FQ goals and FACTS device categories. This study quantitatively compares AI-enhanced and traditional controllers and uses key performance indicators such as response time, total harmonic distortion (THD), precision of voltage regulation, and reactive power compensation effectiveness. In addition, the analysis discusses the main implementation obstacles, such as data shortages, computational time, readability, and regulatory limitations, and suggests mitigation measures for these issues. The conclusion outlines a clear future research direction towards physics-informed neural networks, federated learning, which facilitates decentralized control, digital twins, which facilitate real-time validation, and multi-agent reinforcement learning, which facilitates coordinated operation. Through the current research synthesis, this study provides researchers, engineers, and system planners with actionable information to create a next-generation AI-FACTS framework that can support resilient and high-quality power delivery."
+    },
+    {
+      "title": "Implementation of SOC based cost effective power management in hybrid electric train using physics informed neural network control",
+      "scopus_id": "105011389257",
+      "eid": "2-s2.0-105011389257",
+      "doi": "10.1016/j.est.2025.117793",
+      "publication_name": "Journal of Energy Storage",
+      "cover_date": "2025-10-10",
+      "year": "2025",
+      "subtype": "Article",
+      "citedby_count": 4,
+      "openaccess": "0",
+      "authors": [
+        "Sivaraman P.R."
+      ],
+      "affiliations": [
+        "Rajalakshmi Engineering College"
+      ],
+      "abstract": "The increasing need for energy-efficient and sustainable transportation has led to the development of hybrid electric trains powered by both battery systems and external DC catenary lines. This study proposes a State of Charge (SOC)-based power management strategy that intelligently coordinates energy flow between the battery and the grid, optimizing operational efficiency and minimizing energy costs. The strategy employs a Physics-Informed Neural Network (PINN)-based control system to determine the most economical and reliable power source in real-time, based on the battery's SOC and the availability of the catenary supply. The proposed scheme is evaluated under three operational scenarios: (i) full operation using catenary, (ii) battery-only mode, and (iii) hybrid operation using both sources. A realistic drive cycle simulating urban and rural transitions, variable speeds, and non-electrified zones is used for performance assessment. Simulation results reveal that the hybrid mode with PINN control significantly reduces energy consumption and operational costs compared to conventional methods. Specifically, the hybrid PINN-based system achieves the lowest power consumption (748.4 kW), energy usage (1317.1 kWh), and cost (₹9219.7), outperforming both ANN and Fuzzy logic controllers. The proposed SOC-based approach enhances energy autonomy, ensures efficient use of available power sources, and extends battery life by avoiding excessive discharge. Additionally, it adapts effectively to route conditions such as gradients, curvature, and speed transitions. This work demonstrates that intelligent energy management using SOC and PINN not only improves the efficiency and cost-effectiveness of hybrid electric trains but also supports sustainable railway operations for the future."
+    },
+    {
+      "title": "Data-driven machinery fault diagnosis: A comprehensive review",
+      "scopus_id": "85217930653",
+      "eid": "2-s2.0-85217930653",
+      "doi": "10.1016/j.neucom.2025.129588",
+      "publication_name": "Neurocomputing",
+      "cover_date": "2025-04-28",
+      "year": "2025",
+      "subtype": "Short Survey",
+      "citedby_count": 87,
+      "openaccess": "1",
+      "authors": [
+        "Neupane D."
+      ],
+      "affiliations": [
+        "Deakin University"
+      ],
+      "abstract": "In this era of advanced manufacturing, it is now more crucial than ever to diagnose machine faults as early as possible to guarantee their safe and efficient operation. With the increasing complexity of modern industrial processes, traditional machine health monitoring approaches cannot provide efficient performance. With the massive surge in industrial big data and the advancement in sensing and computational technologies, data-driven machinery fault diagnosis solutions based on machine/deep learning approaches have been used ubiquitously in manufacturing applications. Timely and accurately identifying faulty machine signals is vital in industrial applications for which many relevant solutions have been proposed and are reviewed in many earlier articles. Despite the availability of numerous solutions and reviews on machinery fault diagnosis, existing works often lack several aspects. Most of the available literature has limited applicability in a wide range of manufacturing settings due to their concentration on a particular type of equipment or method of analysis. Additionally, discussions regarding the challenges associated with implementing data-driven approaches, such as dealing with noisy data, selecting appropriate features, and adapting models to accommodate new or unforeseen faults, are often superficial or completely overlooked. Thus, this survey provides a comprehensive review of the articles using different types of machine learning approaches for the detection and diagnosis of various types of machinery faults, highlights their strengths and limitations, provides a review of the methods used for predictive analyses, comprehensively discusses the available machinery fault datasets, introduces future researchers to the possible challenges they have to encounter while using these approaches for fault diagnosis and recommends the probable solutions to mitigate those problems. The future research prospects are also pointed out for a better understanding of the field. We believe that this article will help researchers and contribute to the further development of the field."
+    },
+    {
+      "title": "Physics-informed neural network with fuzzy partial differential equation for pavement performance prediction",
+      "scopus_id": "85215127627",
+      "eid": "2-s2.0-85215127627",
+      "doi": "10.1016/j.autcon.2025.105983",
+      "publication_name": "Automation in Construction",
+      "cover_date": "2025-03-01",
+      "year": "2025",
+      "subtype": "Article",
+      "citedby_count": 19,
+      "openaccess": "0",
+      "authors": [
+        "Li J."
+      ],
+      "affiliations": [
+        "Hebei University of Technology"
+      ],
+      "abstract": "The prediction of pavement deterioration is critical for road maintenance and construction. A thorough understanding of road deterioration mechanisms can enhance the effectiveness of maintenance efforts and prevent further degradation. In this paper, a physics-informed neural network (PINN) was developed to incorporate insights from both big data and the macroscopic deterioration behavior of pavements. A fuzzy partial differential equation (FPDE) was employed as the representative constraint equation based on pavement fatigue cracking theory. Ten years of deterioration data were collected from a selected highway in China to validate the theoretical and practical aspects of the proposed method. The results indicate that the PINN model achieves superior physical consistency, with the prediction accuracy improving by 20.9 % and 11.4 % compared to the BPNN and XGBoost models, respectively. This study introduces a method that aligns data consistency with physical laws and enhances the interpretability of pavement deterioration."
+    },
+    {
+      "title": "Deep fuzzy physics-informed neural networks for forward and inverse PDE problems",
+      "scopus_id": "85206656111",
+      "eid": "2-s2.0-85206656111",
+      "doi": "10.1016/j.neunet.2024.106750",
+      "publication_name": "Neural Networks",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Article",
+      "citedby_count": 15,
+      "openaccess": "0",
+      "authors": [
+        "Wu W."
+      ],
+      "affiliations": [
+        "College of Computer Science"
+      ],
+      "abstract": "As a grid-independent approach for solving partial differential equations (PDEs), Physics-Informed Neural Networks (PINNs) have garnered significant attention due to their unique capability to simultaneously learn from both data and the governing physical equations. Existing PINNs methods always assume that the data is stable and reliable, but data obtained from commercial simulation software often inevitably have ambiguous and inaccurate problems. Obviously, this will have a negative impact on the use of PINNs to solve forward and inverse PDE problems. To overcome the above problems, this paper proposes a Deep Fuzzy Physics-Informed Neural Networks (FPINNs) that explores the uncertainty in data. Specifically, to capture the uncertainty behind the data, FPINNs learns fuzzy representation through the fuzzy membership function layer and fuzzy rule layer. Afterward, we use deep neural networks to learn neural representation. Subsequently, the fuzzy representation is integrated with the neural representation. Finally, the residual of the physical equation and the data error are considered as the two components of the loss function, guiding the network to optimize towards adherence to the physical laws for accurate prediction of the physical field. Extensive experiment results show that FPINNs outperforms these comparative methods in solving forward and inverse PDE problems on four widely used datasets. The demo code will be released at https://github.com/siyuancncd/FPINNs."
+    },
+    {
+      "title": "Fuzzy-PINN: A Novel Framework for Robust Climate Anomaly Detection and Prediction",
+      "scopus_id": "105035301430",
+      "eid": "2-s2.0-105035301430",
+      "doi": "10.1109/GIEST66547.2025.11387387",
+      "publication_name": "2025 IEEE 2nd International Conference on Green Industrial Electronics and Sustainable Technologies Giest 2025",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Conference Paper",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Mondal H.S."
+      ],
+      "affiliations": [
+        "B.P. Poddar Institute of Management and Technology"
+      ],
+      "abstract": "Accurate climate predictions are vital for disaster preparedness, agricultural planning, and sustainable policy making, particularly in regions like West Bengal, where extreme weather events are frequent. However, traditional statistical and machine learning models often falter with the complex, uncertain nature of climate data, producing results that may not align with physical reality. We propose a novel, userfriendly climate prediction approach that integrates fuzzy logic with Physics-Informed Neural Networks (PINNs). Fuzzy logic employs intuitive, human-like reasoning to manage uncertainty, while PINNs incorporate physical laws to ensure scientifically consistent predictions. Trained on historical climate data from the Indian Meteorological Department (IMD), our system effectively detects local temperature and rainfall anomalies. Our findings demonstrate that this hybrid method achieves a 39.36% loss reduction in accuracy (final total loss: 0.6335 at epoch 1400, final data loss: 0.6224), outperforming traditional PINNs, which achieve a 34.02% loss reduction (final total loss: 0.7101 at epoch 900, final data loss: 0.6590). This approach offers improved prediction accuracy and interpretability, providing a robust tool for local climate forecasting and early warning systems."
+    },
+    {
+      "title": "PINN-Based Predefined-Time Observer Approach to Intermittent Fault Detection for Nonlinear Systems",
+      "scopus_id": "105032537089",
+      "eid": "2-s2.0-105032537089",
+      "doi": "10.1109/NTCI67886.2025.11308496",
+      "publication_name": "Proceedings of 2025 International Conference on New Trends in Computational Intelligence Ntci 2025",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Conference Paper",
+      "citedby_count": 1,
+      "openaccess": "0",
+      "authors": [
+        "Huai W."
+      ],
+      "affiliations": [
+        "China University of Petroleum (East China)"
+      ],
+      "abstract": "This paper studies the intermittent fault detection problem for nonlinear systems using the predefinedtime observer approach. Specifically, a novel framework for IFD is established for Takagi-Sugeno (T-S) fuzzy nonlinear systems, eliminating the need for conventional sector-bound or Lipschitz assumptions while suppressing the smearing effect. To realize the fault detection within preset time, some conditions ensuring predefined-time stability of the error dynamics are deduced by Lyapunov stability theories. Then, a physics-informed neural network (PINN)-bascd predefinedtime observer is developed for the system. A specialized PINN architecture is constructed to find the proper Lyapunov function and observer parameters. Finally, comprehensive numerical studies demonstrate the proposed method's superior performance over existing approaches, and highlight significant advantages in implementation simplicity for practical applications."
+    },
+    {
+      "title": "MmPiFNN: A multi-mode physics-informed fuzzy neural network for passive recognition of surface ships by underwater equipment using ship radiated noise signals",
+      "scopus_id": "105025524267",
+      "eid": "2-s2.0-105025524267",
+      "doi": "10.1016/j.dt.2025.11.003",
+      "publication_name": "Defence Technology",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "1",
+      "authors": [
+        "Liu F."
+      ],
+      "affiliations": [
+        "Northwestern Polytechnical University",
+        "Hanjiang National Laboratory"
+      ],
+      "abstract": "Ship radiated noise (SRN) is a key acoustic cue for underwater platforms such as submarines to detect, identify, and track surface vessels in long-range sonar confrontation scenarios. Accurate classification of SRN signals is thus critical for underwater target recognition and maritime situational awareness. However, under complex and dynamic marine environments, SRN recognition remains highly challenging due to strong background noise, sample imbalance, and limited availability of labeled data. To enhance recognition performance under these constraints, this paper proposes a novel multi-mode physics-informed fuzzy neural network (MmPiFNN) that integrates multi-mode features, fuzzy inference, and physics-based constraints. The model applies Wasserstein generative adversarial network-based data augmentation to address class imbalance and data scarcity. It then extracts time domain, time-frequency domain, and spatial domain features in parallel, followed by a fuzzy inference mechanism that adaptively fuses multi-mode information, improving interpretability. The fused features are input into a physics-informed neural network enhanced with three physics-based constraints: classification loss, multi-mode consistency loss, and physics-informed residual loss, enabling end-to-end physically consistent learning. The experimental results demonstrate that the proposed MmPiFNN achieves a classification precision of 91.22% on the DeepShip Dataset, outperforming existing models. Moreover, it maintains stable and high recognition performance even under small sample conditions, indicating strong practical value and promising application potential."
+    },
+    {
+      "title": "A titanium oxide- and silver-based hybrid nanofluid flow between two Riga walls that converge and diverge through a machine-learning approach",
+      "scopus_id": "105019330416",
+      "eid": "2-s2.0-105019330416",
+      "doi": "10.1515/ntrev-2025-0212",
+      "publication_name": "Nanotechnology Reviews",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Article",
+      "citedby_count": 0,
+      "openaccess": "1",
+      "authors": [
+        "Alqarni M.M."
+      ],
+      "affiliations": [
+        "King Khalid University"
+      ],
+      "abstract": "The silver (Ag) and titanium oxide (TiO2) nanoparticle combination is responsible for the uniform heat distribution, which enhances the heat transfer of the hybrid nanofluid (HNF). The HNFs are capable of enhancing heat transfer, which has significant applications in energy resources and heat exchangers. The flow is the result of the convergence and divergence of two non-parallel Riga walls. The control volume finite element method is employed to obtain a microscopic view of the HNFs between non-parallel rigid walls. Furthermore, the governing equations of the physical system are solved using a machine learning technique called wavelet-based physics-informed neural network. The methodology’s implementation is flexible due to the nonlinearity of the equations, and the activation function used enhances the accuracy of the solution. Enhancement of the heat transfer rate is obtained by varying the embedded parameters. The percentage increase in heat transfer rate is achieved from 30.7 to 24.3% using the Ag and TiO2 HNFs. The fuzzy inference technique function outputs, mean squared error results, and error normalized squared error are observed with the best validation employing the neural network. In the end, the results are compared with the existing literature."
+    },
+    {
+      "title": "Automated Tuning of Fuzzy Systems to Solve Ordinary Differential Equations",
+      "scopus_id": "105017432666",
+      "eid": "2-s2.0-105017432666",
+      "doi": "10.1109/FUZZ62266.2025.11152176",
+      "publication_name": "IEEE International Conference on Fuzzy Systems",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Conference Paper",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [
+        "Ferranti L."
+      ],
+      "affiliations": [
+        "Aalto University"
+      ],
+      "abstract": "Physics-Informed Neural Networks (PINNs) have recently emerged as a powerful method for solving differential equations by leveraging machine learning techniques. However, while neural networks benefit from universal approximation properties, they often lack interpretability, making their inner workings difficult to understand. In contrast, fuzzy systems, which also exhibit universal approximation capabilities, offer a more transparent alternative due to their rule-based structure. In this paper, we introduce Physics-Informed Fuzzy Systems (PIFS) as a novel approach to solving Ordinary Differential Equations (ODEs). Using the recently developed FuzzyLogic.jl framework, we demonstrate how fuzzy systems can be optimized to approximate ODE solutions effectively. Our study compares the accuracy and interpretability of fuzzy systems against PINNs, and shows that PIFS can achieve faster convergence and lower model complexity, highlighting their potential for physics-informed machine learning."
+    },
+    {
+      "title": "Neural Architecture Search-Guided Physics-Informed Neural Network for Energy Management in Hybrid Energy Storage System with Electric Vehicles",
+      "scopus_id": "105013849842",
+      "eid": "2-s2.0-105013849842",
+      "doi": "10.1109/ICIMA64861.2025.11073918",
+      "publication_name": "Proceedings of 7th International Conference on Inventive Material Science and Applications Icima 2025",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Conference Paper",
+      "citedby_count": 8,
+      "openaccess": "0",
+      "authors": [
+        "Sivaramkrishnan M."
+      ],
+      "affiliations": [
+        "Karpagam College of Engnieering"
+      ],
+      "abstract": "An efficient Energy Management (EM) of a Hybrid Energy Storage System (HESS) combining batteries and Supercapacitors (SCs) is essential for enhancing the performance and reliability of Electric Vehicles (EVs). However, challenges such as high integration costs, energy losses during power conversion, and the complexity of coordinating multiple storage units can impact overall system efficiency and longevity. To overcome these drawbacks, this manuscript proposes a technique for optimizing EM in HESS with EVs. The suggested method is named as Neural Architecture Search-Guided Physics Informed Neural Network (NASPINN). The main aim of the suggested EM system is to enhance the integration of a HESS for EVs, improving efficiency, reliability, and sustainability while reducing operational costs and maximizing energy utilization. The suggested NASPINN predicts future energy demand and charging/discharging profiles for EVs based on driving patterns and power input variations. By then, the suggested approach is implemented in MATLAB and contrasted with several other methods that are currently in use. The suggested technique outperforms all existing approaches such as Fuzzy Logic Control (FLC), Artificial Neural Network (ANN), and Convolutional Neural Network (CNN). The GAO-MSNN technique reaches operational efficiency at 98.7% while using an operational cost that equals 1503cents. These results show that the suggested method leads existing techniques in both operational efficiency and reduced cost while presenting itself as an optimal option for HESS optimization in EVs."
+    },
+    {
+      "title": "2025 3rd International Conference on Mechatronics, Control and Robotics, ICMCR 2025",
+      "scopus_id": "105004657803",
+      "eid": "2-s2.0-105004657803",
+      "doi": null,
+      "publication_name": "2025 3rd International Conference on Mechatronics Control and Robotics Icmcr 2025",
+      "cover_date": "2025-01-01",
+      "year": "2025",
+      "subtype": "Conference Review",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [],
+      "affiliations": [],
+      "abstract": "The proceedings contain 22 papers. The topics discussed include: industrial ahu control improvements using fuzzy logic for energy efficiency and comfort; a hybrid nut sorting system: utilizing machine vision and augmented information for efficient human-robot collaboration; using sliding mode controller to trajectory tracking of the four Mecanum wheel mobile robot applied in automotive plants; balancing ground reaction forces on quadrupeds for simplified motion controller design; geometric control methods for on-orbit assembly of modular spacecraft cluster; generalized wavefront path planning; a self-aware robotic machining architecture based on physics-informed neural networks; and improved path planning algorithms to minimize turning costs for a differential-drive autonomous surface vehicle."
+    },
+    {
+      "title": "Optimizing solar photovoltaic and biomass integration for electric vehicle charging stations in metropolitan cities: A hybrid approach",
+      "scopus_id": "85200773244",
+      "eid": "2-s2.0-85200773244",
+      "doi": "10.1002/oca.3190",
+      "publication_name": "Optimal Control Applications and Methods",
+      "cover_date": "2024-11-01",
+      "year": "2024",
+      "subtype": "Article",
+      "citedby_count": 4,
+      "openaccess": "1",
+      "authors": [
+        "Udaiyakumar S."
+      ],
+      "affiliations": [
+        "Sri Ramakrishna Institute of Technology"
+      ],
+      "abstract": "This paper proposes a hybrid strategy for designing and optimizing a hybrid solar photovoltaic (PV) and biomass-based electric vehicle charging station (EVCS) in metropolitan cities. The proposed strategy is the joint execution of the dung beetle optimizer (DBO) and Finite Basis Physics-Informed Neural Networks Technique. It is hence called the DBO-FBPINNs approach. The proposed strategy aims are to minimize initial cost and operating cost, net present cost, and levelized cost of energy. The design phase involves the energy storage systems, integration of solar PV panels, and biomass generators to warranty a reliable and continuous power supply for the EV charging infrastructure. Feasibility analysis encompasses various technical, economic, and environmental aspects. The converter's control signal is optimized via the DBO method. The FBPINNs model is used to forecast the optimal control parameters of the converter. By then, the proposed DBO-FBPINNs method is implemented in the MATLAB platform and evaluated their performance with various present strategy's like deep neural network (DNN), fuzzy neural network (FNN), and recurrent neural network (RNN). When compared to other current technologies, the proposed strategy exhibits a low cost of $1.2."
+    },
+    {
+      "title": "Physics-guided deep learning-based inversion for airborne electromagnetic data",
+      "scopus_id": "85200221938",
+      "eid": "2-s2.0-85200221938",
+      "doi": "10.1093/gji/ggae244",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2024-09-01",
+      "year": "2024",
+      "subtype": "Article",
+      "citedby_count": 13,
+      "openaccess": "1",
+      "authors": [
+        "Wu S."
+      ],
+      "affiliations": [
+        "Peking University"
+      ],
+      "abstract": "The Earth’s subsurface structure provides critical insights into sustainable resource management and geologic evolution. The airborne electromagnetic (AEM) method is an efficient data acquisition technique and can be used to image the underground resistivity structure with high spatial resolution. However, inversion of the increasingly huge volume of AEM data poses a heavy computational burden. In this study, we develop a hybrid deep learning-based approach by using the physics-guided neural network (PGNN) which incorporates the governing physical laws into the loss function to solve the AEM inverse problem. The PGNN integrates the strength of data-driven method for representation learning with electromagnetic laws and allows for the underlying physical constraints to be strictly satisfied. We validate the effectiveness of our approach using both synthetic and field datasets. Compared with the classic Gauss–Newton method, our PGNN inversion system shows strong robustness against multiple noise sources and reduces the risk of being trapped in local extrema. Moreover, the PGNN-inverted results are physically more consistent with the AEM observations compared to the purely data-driven approach. Application to the field AEM data from Northern Australia demonstrates that the PGNN-based inversion framework effectively estimates the subsurface electrical properties with considerable lateral continuity and significantly higher efficiency, completing the inversion of more than 2734000 AEM soundings taking only minutes on a common PC. Our proposed PGNN-based method shows great promise for large-scale underground resistivity imaging, and the well-identified subsurface resistivity structure can effectively improve our understanding of resource distributions and geological hazards."
+    },
+    {
+      "title": "9th World Congress on Civil, Structural, and Environmental Engineering, CSEE 2024",
+      "scopus_id": "85195199733",
+      "eid": "2-s2.0-85195199733",
+      "doi": null,
+      "publication_name": "World Congress on Civil Structural and Environmental Engineering",
+      "cover_date": "2024-01-01",
+      "year": "2024",
+      "subtype": "Conference Review",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [],
+      "affiliations": [],
+      "abstract": "The proceedings contain 116 papers. The special focus in this conference is on Civil, Structural, and Environmental Engineering. The topics include: Analysis of the Influence of Waste Shear Strength Parameters on Landfill Slope Stability; study of Rainfall via Radar Image during Typhoon Morakot in Taiwan; preliminary Evaluation of the Effects of the Unsaturated Conditions on the Pre-Shearing State of Stress of Quarzitic Tailings; geotechnical Challenges and Technical Solutions for Settlements Reduction for the New Access Gallery to the Ceneri base Tunnel (Switzerland); comparative Analysis for Numerical Modelling and Design of Anchored Retaining Structures; Numerical Investigation of the Effect of Rolling Friction on Landslides by DEM; probabilistic Rock Mass Classification from Prior Construction for the Future Extension of a Tunnel; application of Nonlinear Consolidation Theory to Investigate Slurry/Marsh Soil Consolidation Behavior at Louisiana Coast; plane Strain Sand Properties from Numerical Modelling of Direct Shear Test; comprehensive Methodology for Landslide Risk Assessment Using Fuzzy Logic Systems: A Step-by-Step Approach; stability Analysis of Surface and Subsurface Geological Hazards Using Numerical Approach in Hydropower Project of India- a Case Study; parametric Study on the Stability of Crown Pillars Considering MultiVariate Regression and K-Cross Validation Techniques; thermal Digital Twins of Asphalt Pavements using Physics-informed Neural Networks; evaluation of Liquefaction Based On Shear Wave Velocity Using Machine Learning; axial and Lateral Performance of Micropiles in Till; seismic Fragility Functions of a Tailings Dam Affected by Subduction Earthquakes; shear Strains in Cracked Reinforced Concrete Beams; MWD data Analysis for Risk Assessment and Process Optimization in Tunneling."
+    },
+    {
+      "title": "Artificial intelligence–assisted data-driven control of power electronics systems",
+      "scopus_id": "85189570422",
+      "eid": "2-s2.0-85189570422",
+      "doi": "10.1016/B978-0-323-85622-5.00005-5",
+      "publication_name": "Control of Power Electronic Converters and Systems Volume 4",
+      "cover_date": "2024-01-01",
+      "year": "2024",
+      "subtype": "Book Chapter",
+      "citedby_count": 3,
+      "openaccess": "0",
+      "authors": [
+        "Zhao S."
+      ],
+      "affiliations": [
+        "Aalborg University"
+      ],
+      "abstract": "Data-driven solutions enabled by artificial intelligence (AI) have shown great potential in power electronics. Compared with conventional control methods, data-driven control methods are flexible and efficient and have fewer requirements regarding system physical knowledge. As for control-related applications, this chapter presents AI-based control approaches to power electronics applications, covering control fundamentals, data-driven principles, practical examples, and outlooks. It starts by discussing the control fundamentals from a data-driven perspective. Then, relevant AI tools, including metaheuristic methods, fuzzy logic, and machine learning methods, are presented. Specific examples are analyzed in control optimization, a fuzzy logic–based controller, a neural network-based controller, and a reinforcement learning controller. Finally, future outlooks on the state of the art in this synergistic topic are summarized."
+    },
+    {
+      "title": "Simulating seismic multifrequency wavefields with the Fourier feature physics-informed neural network",
+      "scopus_id": "85144604941",
+      "eid": "2-s2.0-85144604941",
+      "doi": "10.1093/gji/ggac399",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2023-03-01",
+      "year": "2023",
+      "subtype": "Article",
+      "citedby_count": 76,
+      "openaccess": "1",
+      "authors": [
+        "Song C."
+      ],
+      "affiliations": [
+        "Imperial College London",
+        "Jilin University"
+      ],
+      "abstract": "To simulate seismic wavefields with a frequency-domain wave equation, conventional numerical methods must solve the equation sequentially to obtain the wavefields for different frequencies. The monofrequency equation has the form of a Helmholtz equation. When solving the Helmholtz equation for seismic wavefields with multiple frequencies, a physics-informed neural network (PINN) can be used. However, the PINN suffers from the problem of spectral bias when approximating high-frequency components. We propose to simulate seismic multifrequency wavefields using a PINN with an embedded Fourier feature. The input to the Fourier feature PINN for simulating multifrequency wavefields is 4-D, namely the horizontal and vertical spatial coordinates of the model, the horizontal position of the source, and the frequency, and the output is multifrequency wavefields at arbitrary source positions. While an effective Fourier feature initialization strategy can lead to optimal convergence in training this network, the Fourier feature PINN simulates multifrequency wavefields with reasonable efficiency and accuracy."
+    },
+    {
+      "title": "25th International Conference on Neuroinformatics, 2023",
+      "scopus_id": "85175791950",
+      "eid": "2-s2.0-85175791950",
+      "doi": null,
+      "publication_name": "Studies in Computational Intelligence",
+      "cover_date": "2023-01-01",
+      "year": "2023",
+      "subtype": "Conference Review",
+      "citedby_count": 0,
+      "openaccess": "0",
+      "authors": [],
+      "affiliations": [],
+      "abstract": "The proceedings contain 51 papers. The special focus in this conference is on Neuroinformatics. The topics include: Towards Solving Classification Tasks Using Spiking Neurons with Fixed Weights; a Spiking Neuron Synaptic Plasticity Model Optimized for Unsupervised Learning; centre-Lateral Threshold Filtering as a Method for Neuromorphic Data Coding; permanent Sharp Switches in Brain Waves During Spoken Word Recognition; cognitive Neuro-Fuzzy Control Systems; neurocognitive Processing of Attitude-Consistent and Attitude-Inconsistent Deepfakes: N400 Study; Real-Time Movement-Related EEG Phenomena Detection for Portable BCI Devices. Neural Network Approach; Recognition of Spoken Words from MEG Data Using Covariance Patterns; non-visual Eye-Movements Model During Performing Cognitive Tasks in Short-Term Memory; Solving the Problem of Diagnosing a Disease by ECG on the PTB-XL Dataset Using Deep Learning; mechanisms for Contribution of Modifiable Inhibition to Increasing Signal-to-Noise Ratio and Contrasted Representations of Sensory Stimuli in the Neocortex; A Photostimuli Presenting Device for Customized SSVEP-based Brain-Computer Interfaces; Graph Neural Networks for Analysis of rs-fMRI Differences in Open vs Closed Conditions; does a Recurrent Neural Network Form Recognizable Representations of a Fixed Event Series?; language Models Explain Recommendations Based on Meta-Information; analysis of Text Data Reliability Based on the Audience Reactions to the Message Source; Analysing Family of Pareto Front-Based Evolutionary Algorithms for PINNs: A Case Study of Solving the Laplace Equation with Discontinuous Boundary Conditions; unawareness as a Cause of Determinism Violation. A Metaphoric Model; the Variable Resistor Under a High-Frequency Signal; modeling of Natural Needs of Autonomous Agents; Zero-Shot NER via Extractive Question Answering; study of Modifications of Gender Genetic Algorithm; mean-Field Model of Brain Rhythms Controlled by Glial Cells; modeling Neuron-Like Agents with a Network Internal Structure; cognitive Functions of Cerebellum and Educational Neuroscience."
+    },
+    {
+      "title": "Progress in additive manufacturing, additive repair and fatigue evaluation of aviation titanium alloy blades",
+      "scopus_id": "85175699167",
+      "eid": "2-s2.0-85175699167",
+      "doi": "10.1080/21663831.2023.2275599",
+      "publication_name": "Materials Research Letters",
+      "cover_date": "2023-01-01",
+      "year": "2023",
+      "subtype": "Note",
+      "citedby_count": 62,
+      "openaccess": "1",
+      "authors": [
+        "Wang L."
+      ],
+      "affiliations": [
+        "Air Force Engineering University China"
+      ],
+      "abstract": "The aviation industry is a key market that promote additive manufacturing (AM) technology since there are huge demands for precision manufacture of high-value complex structural parts and repair of local defects. Extensive research has been conducted on AM process, characterization, and fatigue evaluation of titanium alloy, but there are rare comprehensive reviews on fatigue evaluation methods used for AM aero-engine blades. Rigorous tests, evaluation, and certification are necessary before AM technology is applied in aero-engine blade repair, although it has shown great advantages in different engineering fields. This paper introduces the application of AM technology in the manufacturing and repair of aero-engine titanium alloy blades, summarizes the key factors affecting the fatigue performance of AM titanium alloys, thoroughly discusses the fatigue mechanism, research methods, and process optimizations of AM parts, and compares the differences among several prediction models in fatigue evaluation of AM titanium alloys. Abbreviations: FOD: foreign object damage; LCF: low cycle fatigue; HCF: high cycle fatigue; LSP: laser shock peening; SP: shot peening; LP: low-pressure; HAZ: heat affected zone; AM: additive manufacturing; LAM: laser additive manufacturing; DED: directed energy deposition; PBF: powder bed fusion; LPBF: laser powder bed fusion; EPBF: electron beam powder bed fusion; LMD: laser metal deposition; LCD: laser cladding deposition; LENS: laser engineered net shaping; SLM: selective laser melting; EBM: electron beam melting; SEBM: selective electron beam melting; SLS: selective laser sintering; DMLS: direct Metal Laser Sintering; DMD-L: direct metal deposition by laser; DMD-P: direct metal deposition by plasma arc; LS: laser sintering; AB: as-built; LOF: lack of fusion; EVS: extreme value statistics; LEVD: largest extreme value distribution; VED: volumetric energy density; PD: probabilistic distribution; MRO: maintenance, repair & operations; STA: solution treatment & aging; BUS: broken-up structure; HIP: hot isostatic pressing; M&P: machining and polishing; SR: stress relief; AN: annealing; DAN: double annealing; PBG: prior β grain; TCT: thermochemical treatment; AC: air cooling; SMAT: surface mechanical attrition treatment; CT: computer tomography; SEM: scanning electron microscope; FCG: fatigue crack propagation; FCGR: fatigue crack propagation rate; SIF: stress intensity factor; EIFS: equivalent initial defect size; LEFM: linear elastic fracture mechanics; ML: machine learning; ANN: artificial neural network; FNN: feed forward neural network; CNN: convolutional neural network; PINN: physics-informed neural network; PPgNN: probabilistic physics-guided neural network; ANFS: adaptive network-based fuzzy system; SVM: support vector machine; SVR: support vector regression; RF: random forest; CDM: continuum damage mechanics. IMPACT STATEMENT: The fatigue performance of additively manufactured titanium alloys is influenced by a combination of microstructure, defects, surface roughness, and residual stresses. In the context of fatigue assessment, the role of defects is typically prioritized."
+    },
+    {
+      "title": "Physics-Informed Hybrid Neural Network Model for MPC: A Fuzzy Approach",
+      "scopus_id": "85175698688",
+      "eid": "2-s2.0-85175698688",
+      "doi": "10.1007/978-3-031-35170-9_17",
+      "publication_name": "Lecture Notes in Networks and Systems",
+      "cover_date": "2023-01-01",
+      "year": "2023",
+      "subtype": "Conference Paper",
+      "citedby_count": 3,
+      "openaccess": "0",
+      "authors": [
+        "Zarzycki K."
+      ],
+      "affiliations": [
+        "Politechnika Warszawska"
+      ],
+      "abstract": "In practice, data from the process typically can be collected only for limited ranges of the entire area of process operation, which limits the quality of data-driven models. On the other hand, a fundamental process model may be available but flawed due to measurement noise or immeasurable model parameters. We recommend the described Physics-Informed Hybrid Neural Network (PIHNN) model to model the process precisely. It is comprised of a series of black-box sub-models; we use Gated Recurrent Unit networks (GRU) in this role. Neural and fundamental sub-models are combined using a fuzzy data fusion block. We report the model development procedure for a benchmark pH reactor and show that the model gives very good accuracy. Finally, the PIHNN model is implemented in a Model Predictive Control algorithm."
+    },
+    {
+      "title": "Interval and fuzzy physics-informed neural networks for uncertain fields",
+      "scopus_id": "85125615969",
+      "eid": "2-s2.0-85125615969",
+      "doi": "10.1016/j.probengmech.2022.103240",
+      "publication_name": "Probabilistic Engineering Mechanics",
+      "cover_date": "2022-04-01",
+      "year": "2022",
+      "subtype": "Article",
+      "citedby_count": 16,
+      "openaccess": "2",
+      "authors": [
+        "Fuhg J.N."
+      ],
+      "affiliations": [
+        "Cornell University College of Engineering"
+      ],
+      "abstract": "Temporally and spatially dependent uncertain parameters are regularly encountered in engineering applications. Commonly these uncertainties are accounted for using random fields and processes, which require knowledge about the appearing probability distributions functions that is not readily available. In these cases non-probabilistic approaches such as interval analysis and fuzzy set theory are helpful to analyze uncertainty. Partial differential equations involving fuzzy and interval fields are traditionally solved using the finite element method where the input fields are sampled using some basis function expansion methods. This approach however relies on information about the spatial correlation of the fields, which is not always obtainable. In this work we utilize physics-informed neural networks (PINNs) to solve interval and fuzzy partial differential equations. The resulting network structures termed interval physics-informed neural networks (iPINNs) and fuzzy physics-informed neural networks (fPINNs) show promising results for obtaining bounded solutions of equations involving spatially and/or temporally uncertain parameter fields. In contrast to finite element approaches, no correlation length specification of the input fields as well as no Monte-Carlo simulations are necessary. In fact, information about the input interval fields is obtained directly as a byproduct of the presented solution scheme. Furthermore, all major advantages of PINNs are retained, i.e. meshfree nature of the scheme, and ease of inverse problem set-up."
+    },
+    {
+      "title": "A versatile framework to solve the Helmholtz equation using physics-informed neural networks",
+      "scopus_id": "85121130084",
+      "eid": "2-s2.0-85121130084",
+      "doi": "10.1093/gji/ggab434",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2022-03-01",
+      "year": "2022",
+      "subtype": "Article",
+      "citedby_count": 105,
+      "openaccess": "0",
+      "authors": [
+        "Song C."
+      ],
+      "affiliations": [
+        "King Abdullah University of Science and Technology"
+      ],
+      "abstract": "Solving the wave equation to obtain wavefield solutions is an essential step in illuminating the subsurface using seismic imaging and waveform inversion methods. Here, we utilize a recently introduced machine-learning based framework called physics-informed neural networks (PINNs) to solve the frequency-domain wave equation, which is also referred to as the Helmholtz equation, for isotropic and anisotropic media. Like functions, PINNs are formed by using a fully connected neural network (NN) to provide the wavefield solution at spatial points in the domain of interest, in which the coordinates of the point form the input to the network. We train such a network by backpropagating the misfit in the wave equation for the output wavefield values and their derivatives for many points in the model space. Generally, a hyperbolic tangent activation is used with PINNs, however, we use an adaptive sinusoidal activation function to optimize the training process. Numerical results show that PINNs with adaptive sinusoidal activation functions are able to generate frequency-domain wavefield solutions that satisfy wave equations. We also show the flexibility and versatility of the proposed method for various media, including anisotropy, and for models with strong irregular topography."
+    },
+    {
+      "title": "Solving the frequency-domain acoustic VTI wave equation using physics-informed neural networks",
+      "scopus_id": "85104878368",
+      "eid": "2-s2.0-85104878368",
+      "doi": "10.1093/gji/ggab010",
+      "publication_name": "Geophysical Journal International",
+      "cover_date": "2021-05-01",
+      "year": "2021",
+      "subtype": "Article",
+      "citedby_count": 194,
+      "openaccess": "1",
+      "authors": [
+        "Song C."
+      ],
+      "affiliations": [
+        "King Abdullah University of Science and Technology"
+      ],
+      "abstract": "Frequency-domain wavefield solutions corresponding to the anisotropic acoustic wave equation can be used to describe the anisotropic nature of the Earth. To solve a frequency-domain wave equation, we often need to invert the impedance matrix. This results in a dramatic increase in computational cost as the model size increases. It is even a bigger challenge for anisotropic media, where the impedance matrix is far more complex. In addition, the conventional finite-difference method produces numerical dispersion artefacts in solving acoustic wave equations for anisotropic media. To address these issues, we use the emerging paradigm of physics-informed neural networks (PINNs) to obtain wavefield solutions for an acoustic wave equation for transversely isotropic (TI) media with a vertical axis of symmetry (VTI). PINNs utilize the concept of automatic differentiation to calculate their partial derivatives, which are free of numerical dispersion artefacts. Thus, we use the wave equation as a loss function to train a neural network to provide functional solutions to the acoustic VTI form of the wave equation. Instead of predicting the pressure wavefields directly, we solve for the scattered pressure wavefields to avoid dealing with the point-source singularity. We use the spatial coordinates as input data to the network, which outputs the real and imaginary parts of the scattered wavefields and auxiliary function. After training a deep neural network, we can evaluate the wavefield at any point in space almost instantly using this trained neural network without calculating the impedance matrix inverse. We demonstrate these features on a simple 2-D anomaly model and a 2-D layered model. Additional tests on a modified 3-D Overthrust model and a 2-D model with irregular topography further validate the effectiveness of the proposed method."
+    },
+    {
+      "title": "Measuring Tissue Elastic Properties Using Physics Based Neural Networks",
+      "scopus_id": "85124160596",
+      "eid": "2-s2.0-85124160596",
+      "doi": "10.1109/LAUS53676.2021.9639231",
+      "publication_name": "Laus 2021 2021 IEEE Uffc Latin America Ultrasonics Symposium Proceedings",
+      "cover_date": "2021-01-01",
+      "year": "2021",
+      "subtype": "Conference Paper",
+      "citedby_count": 14,
+      "openaccess": "0",
+      "authors": [
+        "Mallampati A."
+      ],
+      "affiliations": [
+        "Penn State College of Engineering"
+      ],
+      "abstract": "Ultrasound elastography is a non-invasive and low-cost imaging technique that is used to detect abnormalities in soft tissues. Elastography detects solid tumors from healthy tissues by observing changes in elasticity of tissues on application of force. Reconstruction of initial tissue modulus distribution based on measured displacement/strain fields is called an inverse elasticity problem which has a wide range of applications in medical diagnosis. This paper tries to measure the elastic properties of tissues using Physics-Informed Neural Networks (PINNs). The input data consists of pre-compression and post-compression images of a phantom. Displacement and strain fields are computed from input data which are fed to our PINN model. The PINN model consists of five independent feed-forward neural networks. The model is trained using a loss function that incorporates physics laws based on linear elasticity along with the input data. Lame constants (lambda and mu) are considered as network parameters that change during the training phase. The ground truth lambda value is 920 kPa whereas the value predicted by the model is 925.319 kPa. The results indicated that that PINNs can solve inverse problems in the domain of ultrasound elastography."
+    }
+  ]
+}
